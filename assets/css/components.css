@@ -1,0 +1,93 @@
+.conteudo { width: min(100% - 2.5rem, var(--largura)); margin-inline: auto; }
+
+.pular {
+  position: absolute; left: 1rem; top: -5rem; z-index: 20;
+  padding: .75rem 1.25rem; background: var(--bronze-escuro); color: var(--branco);
+}
+.pular:focus { top: 1rem; }
+
+/* Botões */
+.botao {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 3rem; padding: .75rem 1.75rem;
+  border: 2px solid var(--bronze); border-radius: var(--raio);
+  background: var(--bronze); color: var(--branco);
+  font-weight: 600; line-height: 1.3; text-align: center; text-decoration: none;
+  transition: background-color var(--transicao), border-color var(--transicao), color var(--transicao);
+}
+.botao:hover { background: var(--bronze-escuro); border-color: var(--bronze-escuro); }
+.botao--contorno { background: transparent; color: var(--bronze-escuro); }
+.botao--contorno:hover { color: var(--branco); }
+.botao--claro { background: var(--branco); border-color: var(--branco); color: var(--bronze-escuro); }
+.botao--claro:hover { background: var(--creme); border-color: var(--creme); }
+.acoes { display: flex; flex-wrap: wrap; gap: var(--e-2); }
+
+/* Marca */
+.marca { display: inline-flex; flex-direction: column; text-decoration: none; }
+.marca__nome { font: 400 clamp(1.375rem, 7vw, 1.75rem)/1.1 var(--fonte-marca); color: var(--marca); white-space: nowrap; }
+.marca__slogan { display: none; font-size: .75rem; font-weight: 500; line-height: 1.4; color: var(--bronze-escuro); }
+
+/* Cabeçalho */
+.topo { position: sticky; top: 0; z-index: 10; background: var(--branco); border-bottom: 1px solid var(--linha); }
+.topo__linha { display: flex; align-items: center; gap: .75rem; min-height: var(--topo); }
+.topo .marca { margin-right: auto; }
+.topo .botao { min-height: 2.75rem; padding: .5rem 1rem; font-size: var(--t-sm); }
+.topo__longo { display: none; }
+
+.menu-botao {
+  display: none; width: 2.75rem; height: 2.75rem; padding: .625rem;
+  border: 0; border-radius: var(--raio); background: transparent; color: var(--texto); cursor: pointer;
+}
+.js .menu-botao { display: block; }
+.menu-botao svg { width: 100%; height: 100%; }
+.menu-botao path { transition: transform var(--transicao); transform-origin: center; }
+.menu-botao[aria-expanded="true"] path:first-child { transform: translateY(4px) rotate(45deg); }
+.menu-botao[aria-expanded="true"] path:last-child { transform: translateY(-4px) rotate(-45deg); }
+
+.menu a { display: flex; align-items: center; min-height: 3rem; color: var(--texto); font-weight: 500; text-decoration: none; }
+.menu a:hover { color: var(--bronze-escuro); text-decoration: underline; }
+.menu ul { display: flex; flex-wrap: wrap; column-gap: var(--e-3); }
+
+/* Abertura */
+.abertura { position: relative; background: var(--creme); overflow: hidden; }
+.abertura__grade { display: grid; gap: var(--e-5); padding-block: var(--e-5) var(--e-6); }
+.abertura__texto { display: grid; gap: var(--e-3); align-content: center; justify-items: start; }
+.abertura__texto p { font-size: var(--t-lg); }
+.abertura__foto { position: relative; align-self: center; }
+.abertura__foto::before {
+  content: ""; position: absolute; inset: 3rem -1.25rem -4rem 50%;
+  background: url("../icons/painel.svg") left center / cover; opacity: .6;
+}
+.abertura__foto img { position: relative; box-shadow: var(--sombra); }
+
+/* Seções */
+.secao { padding-block: var(--secao); }
+.secao--creme { background: var(--creme-claro); }
+.secao--escura { background: var(--bronze-escuro); color: var(--branco); }
+.secao--escura :focus-visible { outline-color: var(--branco); }
+.texto { display: grid; gap: var(--e-2); align-content: center; }
+
+.ambiente { display: grid; gap: var(--e-4); }
+.fotos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-2); align-items: start; }
+.foto-34 img { aspect-ratio: 3 / 4; object-fit: cover; }
+.foto-11 img { aspect-ratio: 1; object-fit: cover; }
+
+/* Como chegar */
+.dados { display: grid; gap: var(--e-3); }
+.dados dt { font-weight: 600; }
+.dados dd { margin: 0; color: var(--texto-suave); }
+
+/* Contato */
+.contato { position: relative; overflow: hidden; }
+.contato::before {
+  content: ""; position: absolute; inset: 0 0 0 auto; width: 32%; display: none;
+  background: url("../icons/painel-claro.svg") left center / cover; opacity: .16;
+}
+.contato .conteudo { position: relative; display: grid; gap: var(--e-4); justify-items: start; }
+.contato a:not(.botao) { color: var(--branco); }
+.contato li a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* Rodapé */
+.rodape { padding-block: var(--e-5); font-size: var(--t-sm); color: var(--texto-suave); }
+.rodape .conteudo { display: grid; gap: var(--e-2); }
+.rodape .marca__slogan { display: block; }

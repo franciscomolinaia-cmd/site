@@ -1,0 +1,46 @@
+/* Design tokens. Origem e regras de uso: docs/design-system.md */
+@font-face { font-family: "Belly Betty"; src: url("../fonts/belly-betty.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("../fonts/playfair-display-400-700.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Poppins"; src: url("../fonts/poppins-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Poppins"; src: url("../fonts/poppins-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Poppins"; src: url("../fonts/poppins-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+:root {
+  --bronze: #8b6f47;
+  --bronze-escuro: #6b5437;
+  --marca: #7a6f63;
+  --terracota: #c77a52;
+  --branco: #fff;
+  --creme-claro: #faf8f5;
+  --creme: #f5f1ec;
+  --texto: #2d2d2d;
+  --texto-suave: #5d5d5d;
+  --linha: #e5e5e5;
+
+  --fonte-marca: "Belly Betty", Georgia, serif;
+  --fonte-titulo: "Playfair Display", Georgia, serif;
+  --fonte-texto: "Poppins", system-ui, sans-serif;
+
+  --t-sm: .875rem;
+  --t-base: 1rem;
+  --t-lg: 1.125rem;
+  --t-xl: 1.25rem;
+  --t-h3: 1.5rem;
+  --t-h2: clamp(1.875rem, 1.45rem + 1.8vw, 3rem);
+  --t-h1: clamp(2.25rem, 1.6rem + 2.9vw, 3.75rem);
+
+  --e-1: .5rem;
+  --e-2: 1rem;
+  --e-3: 1.5rem;
+  --e-4: 2rem;
+  --e-5: 3rem;
+  --e-6: 4rem;
+  --e-7: 6rem;
+  --secao: clamp(4rem, 2.5rem + 6vw, 8rem);
+
+  --raio: .5rem;
+  --sombra: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);
+  --transicao: 200ms ease-in-out;
+  --largura: 80rem;
+  --topo: 4.5rem;
+}
